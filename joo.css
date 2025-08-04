@@ -1,0 +1,44 @@
+body{
+    background-image: linear-gradient(rgba(60, 255, 0, 1), rgb(0, 188, 106));
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow-x:hidden ;
+}
+
+.oo{
+    display:grid;
+    justify-content: center;
+    justify-items: center;
+}
+/* .ee{
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+} */
+ .uu{
+    background-color: rgb(46, 170, 211);
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+
+ }
+input{
+    border-radius: 10px;
+    height: 25px;
+    width: 200px;
+}
+.uu:hover{
+    background-color: antiquewhite;
+    color: black;
+    width: 110px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+input:hover{
+    outline:none;
+    
+}
